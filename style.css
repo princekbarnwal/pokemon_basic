@@ -1,0 +1,18 @@
+.pic,.details{
+    width: 205px;
+    border: 1px solid #000000;
+    margin: 0;
+    display: block;
+    text-align: center;
+}
+.pic{
+    background-color: rgba(215, 217, 103, 0.688);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.details{    
+    background-color: yellow;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    font-family: poppins;
+}
